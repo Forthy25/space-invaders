@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Jersey+10&display=swap");
+
+body {
+  background-color: rgb(10, 10, 20);
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+  font-family: "Jersey 10", sans-serif;
+}
+
+h1 {
+  font-weight: 400;
+  font-style: normal;
+  font-size: 64px;
+  margin: 0;
+}
+
+#stats {
+  font-size: 32px;
+  width: 1250px;
+  height: 60px;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+#stats h2 {
+  margin: 0;
+}
+
+#canvas {
+  width: 1300px;
+  height: 1000px;
+}
+
+#game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  outline: 2px solid white;
+  width: 1300px;
+  margin: 20px auto;
+  position: relative;
+}
+
+#startScreen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1300px;
+  height: 1148px;
+  background-color: rgba(5, 5, 10, 1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+#startScreen h1,
+#gameOverScreen h1 {
+  font-size: 120px;
+  padding-bottom: 50px;
+}
+
+#startScreen h2 {
+  font-size: 36px;
+  margin-top: 100px;
+}
+
+#playerName {
+  height: 50px;
+  width: 300px;
+  font-size: 28px;
+  font-family: "Jersey 10", sans-serif;
+  padding-left: 15px;
+}
+
+#startBtn,
+#restartBtn {
+  height: 55px;
+  width: 150px;
+  font-size: 29px;
+  font-family: "Jersey 10", sans-serif;
+  font-weight: bold;
+  color: rgba(5, 5, 10, 1);
+}
+
+#gameOverScreen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1300px;
+  height: 1148px;
+  background-color: rgba(5, 5, 10, 1);
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#scoreList {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 60px;
+  max-height: 400px;
+  overflow-y: auto;
+  font-size: 36px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.visible {
+  display: flex !important;
+}
